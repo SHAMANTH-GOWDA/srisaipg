@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Sai Ladies & Gents PG – Bangalore | Safe, Comfortable & Affordable</title>
+  <meta name="description" content="Sri Sai PG in Nagasandra, Bangalore offers safe, comfortable, and affordable accommodation for ladies and gents with food, WiFi, security, washing machine, hot water, and parking." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== ANIMATED INTRO / VIDEO SCREEN ========== -->
+  <div id="intro-screen">
+    <canvas id="intro-canvas"></canvas>
+    <div id="intro-overlay">
+      <div id="intro-logo">
+        <div class="logo-icon">🏠</div>
+        <h1 id="intro-title">Sri Sai PG</h1>
+        <p id="intro-subtitle">Bangalore's Most Trusted Accommodation</p>
+      </div>
+      <div id="intro-progress">
+        <div id="intro-bar"></div>
+      </div>
+    </div>
+  <button id="skip-btn" onclick="skipIntro()">Skip Intro ›</button>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon-nav">🏠</span>
+        <span class="logo-text">Sri Sai PG</span>
+      </div>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" onclick="closeMenu()">Home</a></li>
+        <li><a href="#about" onclick="closeMenu()">About</a></li>
+        <li><a href="#amenities" onclick="closeMenu()">Amenities</a></li>
+        <li><a href="#pricing" onclick="closeMenu()">Pricing</a></li>
+        <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
+        <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+        <li><a href="tel:09980804526" class="nav-cta" onclick="closeMenu()">📞 Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="pg_room_hero.png" alt="Sri Sai PG Room" class="hero-img" />
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge animate-fadeUp">
+        <span class="badge-dot"></span> Now Accepting Residents
+      </div>
+      <h1 class="hero-title animate-fadeUp delay-1">
+        Your <em>Home Away</em><br/>From Home
+      </h1>
+      <p class="hero-desc animate-fadeUp delay-2">
+        Sri Sai Ladies & Gents PG — Premium accommodation in the heart of Nagasandra, Bangalore.<br/>
+        Safe • Secure • Comfortable • Affordable
+      </p>
+      <div class="hero-actions animate-fadeUp delay-3">
+        <a href="#pricing" class="btn-primary">View Pricing</a>
+        <a href="tel:09980804526" class="btn-secondary">📞 Call Us Now</a>
+      </div>
+      <div class="hero-stats animate-fadeUp delay-4">
+        <div class="stat">
+          <span class="stat-num">24/7</span>
+          <span class="stat-label">Security</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">3x</span>
+          <span class="stat-label">Meals Daily</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">WiFi Coverage</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">₹6K</span>
+          <span class="stat-label">Starting From</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about" class="about section-pad">
+    <div class="container">
+      <div class="section-badge">About Us</div>
+      <h2 class="section-title">Why Choose <span class="highlight">Sri Sai PG?</span></h2>
+      <p class="section-desc">
+        Located in the vibrant Manjunath Nagar area of Nagasandra, Bangalore, Sri Sai PG is designed to give you the comfort and safety of a true home. We cater to both ladies and gents with top-notch facilities and genuine hospitality.
+      </p>
+      <div class="about-grid">
+        <div class="about-card" data-aos>
+          <div class="about-icon">🛡️</div>
+          <h3>100% Safe & Secure</h3>
+          <p>CCTV cameras active 24/7, trained security personnel, and secure entry gates ensure your safety around the clock.</p>
+        </div>
+        <div class="about-card" data-aos>
+          <div class="about-icon">🍛</div>
+          <h3>Homely Food</h3>
+          <p>Three wholesome, hygienic meals daily — breakfast, lunch, and dinner — freshly cooked and nutritious for you every day.</p>
+        </div>
+        <div class="about-card" data-aos>
+          <div class="about-icon">📶</div>
+          <h3>High-Speed WiFi</h3>
+          <p>Blazing fast internet throughout the building, perfect for students, professionals, and anyone who needs to stay connected.</p>
+        </div>
+        <div class="about-card" data-aos>
+          <div class="about-icon">🏡</div>
+          <h3>Prime Location</h3>
+          <p>Situated in Nagasandra, Bangalore — close to tech parks, colleges, hospitals, and public transport routes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AMENITIES SECTION ========== -->
+  <section id="amenities" class="amenities section-pad">
+    <div class="container">
+      <div class="section-badge">Facilities</div>
+      <h2 class="section-title">Everything You <span class="highlight">Need</span></h2>
+      <p class="section-desc">All inclusive — no hidden charges. Everything is included in your monthly rent.</p>
+      <div class="amenities-grid">
+        <div class="amenity-item" data-aos>
+          <div class="amenity-card">
+            <div class="amenity-img-wrap">
+              <img src="pg_food.png" alt="Delicious Daily Meals" />
+            </div>
+            <div class="amenity-info">
+              <span class="amenity-icon">🍽️</span>
+              <h3>3 Meals a Day</h3>
+              <p>Fresh, hygienic, and nutritious home-cooked meals — breakfast, lunch, and dinner included every single day.</p>
+            </div>
+          </div>
+        </div>
+        <div class="amenity-item" data-aos>
+          <div class="amenity-card">
+            <div class="amenity-img-wrap">
+              <img src="pg_security.png" alt="24/7 Security" />
+            </div>
+            <div class="amenity-info">
+              <span class="amenity-icon">🔐</span>
+              <h3>24/7 Security & CCTV</h3>
+              <p>High-definition CCTV cameras cover every corner. Trained security guards ensure a safe environment always.</p>
+            </div>
+          </div>
+        </div>
+        <div class="amenity-item" data-aos>
+          <div class="amenity-card">
+            <div class="amenity-img-wrap">
+              <img src="pg_wifi.png" alt="High-Speed WiFi" />
+            </div>
+            <div class="amenity-info">
+              <span class="amenity-icon">📡</span>
+              <h3>High-Speed WiFi</h3>
+              <p>Unlimited high-speed internet connection available throughout the premises, ideal for work and study.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Amenity Badges -->
+      <div class="amenity-badges">
+        <div class="badge-item" data-aos>🧺 Washing Machine</div>
+        <div class="badge-item" data-aos>🚿 Hot Water</div>
+        <div class="badge-item" data-aos>🅿️ Parking Available</div>
+        <div class="badge-item" data-aos>📷 CCTV Cameras</div>
+        <div class="badge-item" data-aos>🍱 3 Times Food</div>
+        <div class="badge-item" data-aos>📶 WiFi Included</div>
+        <div class="badge-item" data-aos>🔒 24/7 Security</div>
+        <div class="badge-item" data-aos>🏠 Clean Rooms</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICING SECTION ========== -->
+  <section id="pricing" class="pricing section-pad">
+    <div class="container">
+      <div class="section-badge">Pricing</div>
+      <h2 class="section-title">Transparent <span class="highlight">Pricing</span></h2>
+      <p class="section-desc">Choose the plan that suits you. All include food, WiFi, security & all facilities.</p>
+      <div class="pricing-grid">
+        <div class="pricing-card" data-aos>
+          <div class="pricing-header">
+            <span class="room-type">Triple Sharing</span>
+            <span class="room-icon">🛏️🛏️🛏️</span>
+          </div>
+          <div class="pricing-price">
+            <span class="price-currency">₹</span>
+            <span class="price-amount">6,000</span>
+            <span class="price-period">/month</span>
+          </div>
+          <ul class="pricing-features">
+            <li>✅ 3 Sharing Room</li>
+            <li>✅ 3 Times Daily Food</li>
+            <li>✅ Free WiFi</li>
+            <li>✅ Washing Machine</li>
+            <li>✅ Hot Water</li>
+            <li>✅ CCTV Security</li>
+            <li>✅ Parking</li>
+          </ul>
+          <a href="tel:09980804526" class="pricing-btn">Book This Room</a>
+        </div>
+
+        <div class="pricing-card featured" data-aos>
+          <div class="popular-badge">⭐ Most Popular</div>
+          <div class="pricing-header">
+            <span class="room-type">Double Sharing</span>
+            <span class="room-icon">🛏️🛏️</span>
+          </div>
+          <div class="pricing-price">
+            <span class="price-currency">₹</span>
+            <span class="price-amount">7,000</span>
+            <span class="price-period">/month</span>
+          </div>
+          <ul class="pricing-features">
+            <li>✅ 2 Sharing Room</li>
+            <li>✅ 3 Times Daily Food</li>
+            <li>✅ Free WiFi</li>
+            <li>✅ Washing Machine</li>
+            <li>✅ Hot Water</li>
+            <li>✅ CCTV Security</li>
+            <li>✅ Parking</li>
+          </ul>
+          <a href="tel:09980804526" class="pricing-btn">Book This Room</a>
+        </div>
+
+        <div class="pricing-card" data-aos>
+          <div class="pricing-header">
+            <span class="room-type">Single Room</span>
+            <span class="room-icon">🛏️</span>
+          </div>
+          <div class="pricing-price">
+            <span class="price-currency">₹</span>
+            <span class="price-amount">8,000</span>
+            <span class="price-period">/month</span>
+          </div>
+          <ul class="pricing-features">
+            <li>✅ Private Single Room</li>
+            <li>✅ 3 Times Daily Food</li>
+            <li>✅ Free WiFi</li>
+            <li>✅ Washing Machine</li>
+            <li>✅ Hot Water</li>
+            <li>✅ CCTV Security</li>
+            <li>✅ Parking</li>
+          </ul>
+          <a href="tel:09980804526" class="pricing-btn">Book This Room</a>
+        </div>
+      </div>
+      <div class="advance-note">
+        <span>💡</span>
+        <p><strong>Advance:</strong> ₹1,000 (non-refundable) for booking confirmation. Call to enquire about availability.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY / ANIMATION SECTION ========== -->
+  <section id="gallery" class="gallery section-pad">
+    <div class="container">
+      <div class="section-badge">Gallery</div>
+      <h2 class="section-title">See Our <span class="highlight">PG</span></h2>
+      <p class="section-desc">Take a visual tour of your future home.</p>
+      <div class="gallery-frame-viewer">
+        <canvas id="gallery-canvas"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRUST SECTION ========== -->
+  <section class="trust section-pad">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item" data-aos>
+          <span class="trust-icon">👨‍👩‍👧‍👦</span>
+          <h3>Ladies &amp; Gents</h3>
+          <p>Separate accommodation available for both ladies and gents with full privacy and security.</p>
+        </div>
+        <div class="trust-item" data-aos>
+          <span class="trust-icon">⭐</span>
+          <h3>Trusted by Families</h3>
+          <p>Parents can rest easy knowing their children are in a professionally managed, safe environment.</p>
+        </div>
+        <div class="trust-item" data-aos>
+          <span class="trust-icon">📍</span>
+          <h3>Best Location</h3>
+          <p>Conveniently located at Manjunath Nagar 3rd Cross, Nagasandra Post, Bangalore – 560073.</p>
+        </div>
+        <div class="trust-item" data-aos>
+          <span class="trust-icon">📞</span>
+          <h3>Always Available</h3>
+          <p>Our management team is always just a call away for any needs or emergencies throughout the day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact" class="contact section-pad">
+    <div class="container">
+      <div class="section-badge">Get In Touch</div>
+      <h2 class="section-title">Contact & <span class="highlight">Book Now</span></h2>
+      <p class="section-desc">Ready to move in? Reach out to us and we'll get back to you quickly.</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card" data-aos>
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Address</h4>
+              <p>Sri Sai PG<br/>Manjunath Nagar 3rd Cross,<br/>Nagasandra Post,<br/>Bangalore – 560073</p>
+            </div>
+          </div>
+          <div class="contact-card" data-aos>
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Call Us</h4>
+              <p><a href="tel:09980804526">099808 04526</a> (Enquiry)</p>
+              <p><a href="tel:7892682629">78926 82629</a> (Suhas)</p>
+              <p><a href="tel:9611526823">96115 26823</a> (Vitharana)</p>
+            </div>
+          </div>
+          <div class="contact-card" data-aos>
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Find Us on Maps</h4>
+              <a href="https://maps.app.goo.gl/T2HkZrxctnrt5NrD7" target="_blank" class="map-link">Open in Google Maps ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap" data-aos>
+          <h3>Send an Enquiry</h3>
+          <form id="enquiry-form" onsubmit="submitForm(event)">
+            <div class="form-group">
+              <input type="text" id="name" placeholder="Your Full Name" required />
+            </div>
+            <div class="form-group">
+              <input type="tel" id="phone" placeholder="Your Phone Number" required />
+            </div>
+            <div class="form-group">
+              <select id="room-type">
+                <option value="">Select Room Type</option>
+                <option value="single">Single Room – ₹8,000/month</option>
+                <option value="double">Double Sharing – ₹7,000/month</option>
+                <option value="triple">Triple Sharing – ₹6,000/month</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <textarea id="message" placeholder="Any questions or special requirements?" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn-primary form-submit">Send Enquiry 🚀</button>
+          </form>
+          <div id="form-success" class="form-success hidden">
+            ✅ Thank you! We'll contact you within 24 hours.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo-icon-nav">🏠</span>
+          <span class="logo-text">Sri Sai PG</span>
+          <p>Your safe home in Bangalore.<br/>Ladies & Gents Accommodation with all facilities.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#amenities">Amenities</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>📞 <a href="tel:09980804526">099808 04526</a></p>
+          <p>📞 <a href="tel:7892682629">Suhas: 78926 82629</a></p>
+          <p>📞 <a href="tel:9611526823">Vitharana: 96115 26823</a></p>
+          <p>📍 Nagasandra Post, Bangalore-73</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Sri Sai Ladies & Gents PG. All rights reserved.</p>
+        <p>Manjunath Nagar 3rd Cross, Nagasandra Post, Bangalore – 560073</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Call Button -->
+  <a href="tel:09980804526" class="float-call" id="float-call" title="Call Now">
+    📞
+    <span>Call Now</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
